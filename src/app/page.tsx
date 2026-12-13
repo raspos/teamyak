@@ -1,6 +1,7 @@
 "use client";
 
 import React, { useState, useEffect, useCallback } from "react";
+import PublicAnalytics from "./PublicAnalytics";
 import {
   generateFragmentKey,
   encryptMeetingPayload,
@@ -1987,6 +1988,7 @@ function MobileDeviceInstance({
   if (!isLoggedIn || !sessionToken) {
     return (
       <div className="w-full max-w-md mx-auto rounded-3xl bg-white text-slate-900 shadow-xl border border-slate-200 flex flex-col p-8 text-center space-y-6 min-h-[500px] justify-center items-center my-4">
+        <PublicAnalytics />
         <div className="w-20 h-20 rounded-3xl bg-[#FEE500]/20 flex items-center justify-center text-4xl shadow-sm">
           💬
         </div>
